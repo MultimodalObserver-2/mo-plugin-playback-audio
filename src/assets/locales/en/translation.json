@@ -1,0 +1,15 @@
+{
+    "Show Waveform": "Show Waveform",
+    "Show Spectrogram": "Show Spectrogram",
+    "Show Controls": "Show Controls",
+    "Waveform Color": "Waveform Color",
+    "Spectrogram Color": "Spectrogram Color",
+    "Audio Playback": "Audio Playback",
+    "play": "Play",
+    "pause": "Pause",
+    "stop": "Stop",
+    "loading_audio": "Loading audio file...",
+    "error_loading_audio": "Error loading audio file",
+    "no_audio_loaded": "No audio file loaded",
+    "preview_description": "Playback audio files with waveform display"
+}

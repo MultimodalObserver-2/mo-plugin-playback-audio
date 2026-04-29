@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": false,  // ← IMPORTANTE: false
+    "esModuleInterop": true,        // ← Agregar
+    "allowSyntheticDefaultImports": true,  // ← Agregar
+    "strict": true,
+    "skipLibCheck": true,           // ← Agregar para evitar conflictos
+    "noEmit": true
+  },
+  "include": ["src"]
+}

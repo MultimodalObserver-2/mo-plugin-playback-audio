@@ -1,0 +1,15 @@
+{
+    "Show Waveform": "Mostrar Forma de Onda",
+    "Show Spectrogram": "Mostrar Espectrograma",
+    "Show Controls": "Mostrar Controles",
+    "Waveform Color": "Color de Forma de Onda",
+    "Spectrogram Color": "Color de Espectrograma",
+    "Audio Playback": "Audio Playback",
+    "play": "Reproducir",
+    "pause": "Pausar",
+    "stop": "Detener",
+    "loading_audio": "Cargando archivo de audio...",
+    "error_loading_audio": "Error cargando archivo de audio",
+    "no_audio_loaded": "No se cargó ningún archivo de audio",
+    "preview_description": "Visualiza archivos de audio con forma de onda"
+}
