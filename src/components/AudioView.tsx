@@ -79,7 +79,7 @@ export function AudioView({ controls, context, settings }: PluginViewProps) {
 
             } catch (err: any) {
                 console.error("Error cargando audio:", err);
-                setError(`${t("error_loading")}: ${err.message}`);
+                setError(`${t("error_loading_audio")}: ${err.message}`);
             } finally {
                 setIsLoading(false);
             }

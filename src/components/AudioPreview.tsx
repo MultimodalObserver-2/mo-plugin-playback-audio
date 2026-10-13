@@ -16,7 +16,7 @@ export function AudioPreview() {
                 color: "#333",
             }}
         >
-            {t("preview text")}
+            {t("preview_description")}
         </div>
     );
 }

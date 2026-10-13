@@ -1,4 +1,7 @@
 import { vi } from 'vitest'
+import i18n from 'i18next'
+
+i18n.init({ lng: 'en', resources: {} })
 
 Object.defineProperty(window, 'core', {
   value: { fs: { readFileSync: vi.fn().mockResolvedValue('') } },
